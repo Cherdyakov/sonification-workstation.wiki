@@ -12,5 +12,5 @@ After building the project in release mode:
 1. Open a terminal and navigate to the directory containing the release build of **SonificationWorkstation.app**.
 2. Run macdeployqt.  Run it from the directory containing the kit used to build the project (e.g. _/Users/Sean/Qt/5.12.1/clang_64/bin_).  You must pass the -qmldir argument, pointing to the folder containing the project's QML files.  Currently, this is the SonificationWorkstation subproject directory.  Here is an example command, assuming the Qt project is in _Documents/Git_.
 
- `/Users/User/Qt/5.12.1/clang_64/bin/macdeployqt SonificationWorkstation.app -qmldir=/Users/User/Documents/Git/sonification-workstation/sonification-workstation/SonificationWorkstation/`
+ `/Users/User/Qt/5.12.1/clang_64/bin/macdeployqt "Sonification Workstation.app" -qmldir=/Users/User/Documents/Git/sonification-workstation/sonification-workstation/SonificationWorkstation/`
 
