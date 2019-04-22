@@ -14,3 +14,9 @@ After building the project in release mode:
 
  `/Users/User/Qt/5.12.1/clang_64/bin/macdeployqt "Sonification Workstation.app" -qmldir=/Users/User/Documents/Git/sonification-workstation/sonification-workstation/SonificationWorkstation/`
 
+### Make a .DMG
+
+1. Copy the app bundle created in step 2 above to a new folder.
+2. Open Disk Utility -> File -> New Image -> Image From Folder.
+3. Select the folder where you have placed the App. Give a name for the DMG and save.
+
